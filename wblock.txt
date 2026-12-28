@@ -1,0 +1,16 @@
+! Title: General pop-up rules (Safari / wBlock)
+! Expires: 1 day
+! AdGuard syntax
+!
+! Pages may not open pop-up windows, except common sign-in windows.
+! Two forms: no site named, and site endings named (in case one form is ignored).
+#%#//scriptlet('prevent-window-open', '!/^https:\/\/(accounts\.google\.com|appleid\.apple\.com|login\.microsoftonline\.com|login\.live\.com|www\.facebook\.com|www\.paypal\.com|discord\.com|github\.com)\//')
+com,net,org,io,co,to,tv,cam,cc,me,xyz,site,online,live,stream,ws,info,biz,ru,sbs,top,club,click,link,pro,app,dev,uk,ca,us,eu,de,fr,lol,fun,watch,movie,video,mx,in,se,nl,pw,cfd,icu#%#//scriptlet('prevent-window-open', '!/^https:\/\/(accounts\.google\.com|appleid\.apple\.com|login\.microsoftonline\.com|login\.live\.com|www\.facebook\.com|www\.paypal\.com|discord\.com|github\.com)\//')
+!
+! Video ads in JW Player come from its ad add-ons; without them the player goes straight to the video
+||ssl.p.jwpcdn.com/player/plugins/vast/$script
+||ssl.p.jwpcdn.com/player/plugins/googima/$script
+!
+! Pop-up ad network (ExoClick)
+||magsrv.com^$all
+||pemsrv.com^$all
